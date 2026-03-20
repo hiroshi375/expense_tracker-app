@@ -6,7 +6,7 @@ import 'react-native-reanimated';
 import { useColorScheme } from '@/hooks/use-color-scheme';
 
 import { Amplify } from "aws-amplify";
-import awsconfig from "../src/aws-exports";
+import awsconfig from "../aws-exports";
 
 Amplify.configure(awsconfig);
 
