@@ -1,0 +1,29 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-expensetrackerapp-dev-b9ca6-authRole",
+      "UnauthRoleArn": "arn:aws:iam::005466002626:role/amplify-expensetrackerapp-dev-b9ca6-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::005466002626:role/amplify-expensetrackerapp-dev-b9ca6-authRole",
+      "Region": "ap-northeast-1",
+      "DeploymentBucketName": "amplify-expensetrackerapp-dev-b9ca6-deployment",
+      "UnauthRoleName": "amplify-expensetrackerapp-dev-b9ca6-unauthRole",
+      "StackName": "amplify-expensetrackerapp-dev-b9ca6",
+      "StackId": "arn:aws:cloudformation:ap-northeast-1:005466002626:stack/amplify-expensetrackerapp-dev-b9ca6/58eb2640-2452-11f1-9e02-06d48f8539e9",
+      "AmplifyAppId": "d3h1legdvd29dv"
+    },
+    "categories": {
+      "auth": {
+        "expensetrackerappf365bcd8": {}
+      },
+      "api": {
+        "expensetrackerapp": {}
+      },
+      "function": {
+        "expensetrackerapp07496593": {
+          "deploymentBucketName": "amplify-expensetrackerapp-dev-b9ca6-deployment",
+          "s3Key": "amplify-builds/expensetrackerapp07496593-48567037654365646f66-build.zip"
+        }
+      }
+    }
+  }
+}
